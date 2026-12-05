@@ -1,0 +1,11 @@
+@'
+.git/
+.gitignore
+
+.env
+.env.*
+
+*.log
+.DS_Store
+Thumbs.db
+'@ | Set-Content .\frontend\.dockerignore -Encoding ascii

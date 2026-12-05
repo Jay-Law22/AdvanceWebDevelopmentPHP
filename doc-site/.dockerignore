@@ -1,0 +1,13 @@
+.git/
+.gitignore
+
+.env
+.env.*
+
+*.log
+.DS_Store
+Thumbs.db
+
+site/
+__pycache__/
+*.py[cod]

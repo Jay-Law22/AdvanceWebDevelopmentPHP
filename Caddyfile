@@ -1,0 +1,13 @@
+﻿{
+    email {$ACME_EMAIL}
+}
+
+{$APP_DOMAIN} {
+    encode zstd gzip
+    reverse_proxy frontend:80
+}
+
+{$DOCS_DOMAIN} {
+    encode zstd gzip
+    reverse_proxy docs:80
+}
